@@ -1,0 +1,163 @@
+{
+  "issue": 4,
+  "slug": "newsletter-04",
+  "date_label": "December 2026",
+  "author": "Spyro Velaoras",
+  "author_web": "Spyro Velaoras",
+  "upload_date": "December 9, 2026",
+  "title_main": "Selling Your Business to Private Equity: What to Know",
+  "title_italic": "Deal Terms, Risks, and How to Keep a Stake",
+  "subject": "Selling your business to private equity: deal terms, risks, and keeping a stake",
+  "preview_text": "How private equity buyers work, what an offer really pays at closing, and the risks owners should weigh before they sign.",
+  "blocks": [
+    {
+      "p": "A few years ago, most owners of a local service company could picture only two kinds of buyers: a competitor down the road or a national brand. Today there is a third: private equity. Private equity firms raise money from investors, buy companies, grow them, and sell them again. Globally, buyout funds were sitting on about $1.3 trillion they hadn’t yet invested as of mid-2025 <cite>(Bain &amp; Company)</cite>."
+    },
+    {
+      "p": "For an owner, that means more potential buyers and more competition for well-run companies. But selling your business to private equity is different from selling it to a person or a competitor. The price in the first offer is rarely the cash you walk away with on closing day. The buyer also plans to sell the company again someday, and it may want you to stay on as a partner rather than leave. All three differences come from how the buyer thinks."
+    },
+    {
+      "p": "A private equity fund has a limited life, so every company it buys is bought to be sold again. In the United States, the median private equity-backed company sold by the end of 2025 had been held for about six years <cite>(PitchBook)</cite>. During that time, the firm wants to grow profit, often by buying more companies in the same industry, and then sell the larger business at a higher value. That plan shapes everything about the offer: the price, the structure, and what the firm will expect from the owner after closing."
+    },
+    {
+      "p": "That plan also explains why there are two kinds of private equity deals. The first company a firm buys in an industry is called a platform. It needs strong management and systems that can absorb other companies. Every company bought after that is an add-on, folded into the platform. Add-ons are by far the more common deal: in 2025 they made up 72.9% of all U.S. private equity buyouts by number of deals <cite>(PitchBook)</cite>. So for most smaller owners, selling a business to private equity firms really means selling to a company a private equity firm already owns."
+    },
+    {
+      "p": "Pest control shows how this works. In November 2026, Golden Gate Capital announced a recapitalization of All U Need Pest Control, which has 12 locations in Florida, Texas, and South Carolina. The founder and CEO stayed on to lead the company and remain shareholders <cite>(Golden Gate Capital)</cite>. In the same month, consolidators such as Certus and AXN Growth Partners kept buying local companies one at a time <cite>(“Certus Acquires”; “AXN Scoops”)</cite>, which is how add-on buying looks from the outside. Whether a private equity group sees a company as a platform or an add-on changes what it will pay and how it builds the offer."
+    },
+    {
+      "p": "Whichever kind of deal it is, selling your business to a private equity group almost never means one check for the full price. An offer usually has several parts, and only one of them is cash you keep on closing day. Exhibit 1 shows the most common parts and how often they appear in private deals."
+    },
+    {
+      "exhibit_table": {
+        "title": "Only part of a private equity offer is cash you keep at closing",
+        "columns": [
+          "Part of the offer",
+          "What it means for the owner",
+          "How common it is"
+        ],
+        "rows": [
+          [
+            "Cash at closing",
+            "Paid when the deal closes, before the adjustments below",
+            "In every deal, but rarely the full price"
+          ],
+          [
+            "Working capital adjustment",
+            "The price moves up or down based on the cash, receivables, and bills left in the business at closing",
+            "Well over 90% of private deals"
+          ],
+          [
+            "Escrow",
+            "Part of the price is held back for a period to cover problems found after closing",
+            "Median of 10% of deal value"
+          ],
+          [
+            "Earnout",
+            "More money later, only if the business hits set targets",
+            "24% of private deals; median potential of 34% of the closing payment"
+          ],
+          [
+            "Rollover equity",
+            "The owner reinvests part of the price as a stake in the new, larger company",
+            "Often 10% to 30% of the price in mid-sized private equity deals"
+          ]
+        ],
+        "source": "Source: Fasken summary of SRS Acquiom’s 2026 M&A Deal Terms Study (deals in 2025); Gallegos, Porte Brown."
+      }
+    },
+    {
+      "p": "Two of those parts deserve a closer look. The first is rollover equity. Instead of taking all cash, the owner keeps a share of the new company, often somewhere between 10% and 30% of the price <cite>(Gallegos)</cite>. Firms like it because it keeps the owner invested in the result. Owners like it because of the “second bite of the apple”: if the firm grows the company and sells it at a higher value, the owner’s stake can be worth more than it was on day one. The rolled portion can also defer taxes, though only on the amount actually rolled over <cite>(Gallegos)</cite>."
+    },
+    {
+      "p": "The second is the earnout. It closes the gap when the buyer and the seller disagree on what the business is worth: the buyer pays more later if revenue or profit hits a target. On paper, it raises the price. In practice, sellers collect much less than the headline. Across private deals with earnouts, sellers receive about one in five potential earnout dollars, and in deals of $50 million or less upfront that paid anything at all, the median was 43 cents on the dollar <cite>(SRS Acquiom, “M&amp;A Earnout”)</cite>. Exhibit 2 shows the gap."
+    },
+    {
+      "exhibit_bars": {
+        "title": "Sellers collect only part of what earnouts promise",
+        "unit": "",
+        "max": 100,
+        "ticks": [
+          0,
+          25,
+          50,
+          75,
+          100
+        ],
+        "bars": [
+          {
+            "label": "Deals over $50M upfront that paid something",
+            "value": 67,
+            "display": "67¢",
+            "tone": "primary"
+          },
+          {
+            "label": "Deals of $50M or less upfront that paid something",
+            "value": 43,
+            "display": "43¢",
+            "tone": "primary"
+          },
+          {
+            "label": "All earnout deals, share of potential dollars paid",
+            "value": 21,
+            "display": "21¢",
+            "tone": "muted"
+          }
+        ],
+        "source": "Source: SRS Acquiom, M&A Earnout and Milestone Trends (2026). Cents paid per dollar of potential earnout. Top two bars: medians for deals with any payout (2020 to 2025). Bottom bar: share of total potential earnout dollars paid in a 100-deal sample (2021 to mid-2024)."
+      }
+    },
+    {
+      "p": "That doesn’t make earnouts bad. It means an owner should treat an earnout as a bonus that may or may not arrive, not as part of the price. When comparing offers, the cash at closing is the number that matters most."
+    },
+    {
+      "p": "Even a well-built offer carries risks, and owners should weigh them before signing. The risks of selling a business to private equity start with control. After closing, the firm makes the big decisions: budgets, prices, hiring, and which companies to buy next. An owner who rolls over equity becomes a minority investor, and common “drag-along” terms can require minority owners to join a future sale when the firm decides to sell <cite>(Gallegos)</cite>."
+    },
+    {
+      "p": "Debt is the next risk. Buyouts are usually paid for partly with borrowed money <cite>(PitchBook)</cite>, and that debt sits on the company. Rolled equity is usually common stock, which is paid only after the debt and any preferred shares the firm holds when the company is sold <cite>(Gallegos)</cite>. So the second bite of the apple is possible, but it isn’t guaranteed."
+    },
+    {
+      "p": "Culture is harder to measure but just as real. New owners bring new systems, new reporting, and sometimes a new brand. For a company built on long relationships, that change can be hard on customers and on technicians who have worked for the owner for years. Finally, there is the fine print. Escrows, working capital adjustments, and the promises an owner makes about the business in the purchase agreement can each reduce what the owner takes home if something goes wrong."
+    },
+    {
+      "p": "Owners of family businesses have one more thing to weigh. When owners ask how to sell their family business to private equity, the deal is usually the easy part. The harder part is deciding what the family wants afterward. Does a son or daughter want a role in the new company? Should the family name stay on the trucks? Will long-time employees be protected? A buyer may agree to some of these requests, but each one is a point to negotiate. The time to decide is before the first meeting with a buyer, not during it."
+    },
+    {
+      "p": "So, should you sell your small business to private equity? It fits best when the business has steady, recurring revenue, a team that runs the day without the owner, and an owner who is comfortable working with a partner for a few more years. It fits less well when the owner wants a clean, all-cash exit right away, or when the company is too small or too dependent on the owner to stand on its own. In those cases, a sale to a competitor, a larger operator, or a group of combined local companies may be the better path."
+    },
+    {
+      "p": "If private equity is the right fit, here is how to sell your business to private equity, in the order it happens. First, get the books clean. A firm pays a multiple of earnings, usually measured as EBITDA (earnings before interest, taxes, depreciation, and amortization), so every dollar of profit you can prove is worth several dollars at closing. For some companies this step takes years, especially if not all income is on the books. Second, make the business less dependent on you by adding a manager, written procedures, and signed customer agreements. Third, decide what you want from the deal: cash, a stake, a role, or protection for your team."
+    },
+    {
+      "p": "Only then is it time to go to market. Fourth, bring in several qualified buyers, not just the first one who calls, so offers can be compared. Fifth, compare those offers on cash at closing and on terms, not on the headline price. Finally, expect the chosen buyer to review your books, contracts, customers, and licenses in detail before closing. Each step can take longer than owners expect, and deals can take years from first call to close."
+    },
+    {
+      "p": "Hammer Group Associates is an M&A advisory firm for business owners. We help owners understand what their companies are worth, increase their value before a sale, find qualified buyers (including private equity groups), and negotiate the terms through closing. Getting started is simple: book a no-obligation consultation."
+    },
+    {
+      "quote": "The headline price gets the attention, but the cash at closing and the terms behind it decide what an owner really takes home."
+    }
+  ],
+  "works_cited": [
+    "“AXN Scoops Up Two Arizona Pest Control Firms in a Single Week.” <em>Dealroom</em>, 6 Nov. 2026, <a href=\"https://dealroom.co/news/170418-axn-scoops-up-two-arizona-pest-control-firms-in-a-single-week/\">https://dealroom.co/news/170418-axn-scoops-up-two-arizona-pest-control-firms-in-a-single-week/</a>.",
+    "Bain &amp; Company. “Private Equity Outlook 2026: Gaining Traction.” <em>Global Private Equity Report 2026</em>, 2026, <a href=\"https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/\">https://www.bain.com/insights/outlook-gaining-traction-global-private-equity-report-2026/</a>.",
+    "“Certus Acquires Choice Pest Management.” <em>Pest Management Professional</em>, 10 Nov. 2026, <a href=\"https://www.mypmp.net/certus-acquires-choice-pest-management/\">https://www.mypmp.net/certus-acquires-choice-pest-management/</a>.",
+    "Gallegos, Mark. “Rollover Equity in Private Equity Deals: What Business Owners Should Know.” <em>Porte Brown</em>, 2026, <a href=\"https://www.portebrown.com/newsblog-archive/rollover-equity-in-private-equity-deals-what-business-owners-should-know\">https://www.portebrown.com/newsblog-archive/rollover-equity-in-private-equity-deals-what-business-owners-should-know</a>.",
+    "Golden Gate Capital. “All U Need Pest Control Partners with Golden Gate Capital on Recapitalization.” 2 Nov. 2026, <a href=\"https://goldengatecap.com/all-u-need-pest-control-partners-with-golden-gate-capital-on-recapitalization/\">https://goldengatecap.com/all-u-need-pest-control-partners-with-golden-gate-capital-on-recapitalization/</a>.",
+    "PitchBook. <em>2025 Annual US PE Breakdown</em>. 2026, <a href=\"https://pitchbook.brightspotcdn.com/8c/8b/0621ec674566a564da64b1a53874/2025-annual-us-pe-breakdown.pdf\">https://pitchbook.brightspotcdn.com/8c/8b/0621ec674566a564da64b1a53874/2025-annual-us-pe-breakdown.pdf</a>.",
+    "Rose, Caitlin, et al. “Private M&amp;A Deal Trends to Watch: Key Takeaways from SRS Acquiom’s 2026 Study.” <em>Fasken</em>, 2026, <a href=\"https://www.fasken.com/en/knowledge/2026/05/private-ma-deal-trends-to-watch-key-takeaways-from-srs-acquioms-2026-study\">https://www.fasken.com/en/knowledge/2026/05/private-ma-deal-trends-to-watch-key-takeaways-from-srs-acquioms-2026-study</a>.",
+    "SRS Acquiom. <em>M&amp;A Earnout and Milestone Trends</em>. 2026, <a href=\"https://learn.srsacquiom.com/rs/664-KLJ-520/images/2026-ma-earnout-and-milestone-trends.pdf\">https://learn.srsacquiom.com/rs/664-KLJ-520/images/2026-ma-earnout-and-milestone-trends.pdf</a>."
+  ],
+  "disclaimer": "General information only, not legal, tax, or financial advice.",
+  "thumbnail": "newsletter-04-thumbnail.jpg",
+  "thumbnail_alt": "Two business people shaking hands over a contract in a sunny conference room overlooking a small town",
+  "web_slug": "selling-your-business-to-private-equity",
+  "card_summary": "Selling your business to private equity: how PE buyers work, what an offer pays at closing, rollover equity, earnouts, and the risks to weigh.",
+  "takeaways": [
+    "Judge an offer by the cash you keep at closing, since escrows, earnouts, and adjustments can all shrink the headline price.",
+    "Count an earnout as a possible bonus, not part of the price: sellers collect only about one in five promised earnout dollars.",
+    "Rolling 10% to 30% of the price into the new company can pay off at the next sale, but you give up control and get paid after lenders."
+  ],
+  "keywords": "selling your business to private equity, selling a business to private equity firms, selling your business to a private equity group, risks of selling business to private equity, how to sell your business to private equity, should i sell my small business to private equity",
+  "author_bio": "Spyro Velaoras is a partner at Hammer Group Associates, where he advises business owners on maximizing the value of their companies and navigating the sale process."
+}
