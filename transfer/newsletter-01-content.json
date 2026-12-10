@@ -1,0 +1,99 @@
+{
+  "issue": 1,
+  "slug": "newsletter-01",
+  "date_label": "October 2026",
+  "author": "Spyro Velaoras",
+  "author_web": "Spyro Velaoras",
+  "upload_date": "October 17, 2026",
+  "title_main": "What Is a Roll-Up Strategy in Private Equity?",
+  "title_italic": "Why Investors Love Them, and What Small Business Owners Can Learn",
+  "subject": "What is a roll-up strategy in private equity? Why investors love them, and what small business owners can learn",
+  "preview_text": "How buy-and-build strategies work, why private equity uses them, and what they mean for owners of smaller companies.",
+  "blocks": [
+    {
+      "p": "A roll-up strategy, also called buy-and-build, is when a private equity firm buys one company, known as the platform, and then grows it through add-on acquisitions of other businesses <cite>(Brigl et al.)</cite>. Rather than relying solely on organic growth, investors acquire established businesses in the same industry and combine them under one larger organization. A 2024 study by Lertora and Gervasoni found that private equity firms frequently evaluate a company's potential for future acquisitions before making their initial investment."
+    },
+    {
+      "p": "The approach has moved from a niche tactic to a core part of private equity dealmaking. Boston Consulting Group found that the share of private equity deals that included add-on acquisitions climbed from 20% in 2000 to 53% in 2012 <cite>(Brigl et al.)</cite>. PitchBook, which counts deals differently, reported that add-on transactions made up 72.9% of all US private equity buyouts in 2025 <cite>(PitchBook)</cite>."
+    },
+    {
+      "p": "For a business owner operating one or two locations, growth often means expanding into new markets, attracting more customers, or opening additional locations. However, acquiring an established competitor can accelerate this process by immediately adding revenue, customers, employees, and market share. Consolidation also creates opportunities to reduce expenses through shared administration, marketing, technology, and purchasing power. These efficiencies can increase profitability while creating a stronger and more competitive business <cite>(Hammer et al.)</cite>."
+    },
+    {
+      "p": "The financial benefits of consolidation are supported by historical private equity research. A 2016 Boston Consulting Group study found that buy-and-build investments generated an average annual internal rate of return (IRR) of 31.6%, compared with 23.1% for standalone investments. Notably, transactions involving just one or two additional acquisitions achieved an average IRR of 35.5% <cite>(Brigl et al.)</cite>. Although these results reflect a limited historical sample rather than guaranteed future returns, they demonstrate the substantial potential of strategic acquisitions."
+    },
+    {
+      "exhibit_bars": {
+        "title": "Deals with one or two add-ons earned the highest returns",
+        "max": 40,
+        "ticks": [
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        "unit": "%",
+        "bars": [
+          {
+            "label": "One or two add-on acquisitions",
+            "value": 35.5,
+            "display": "35.5%"
+          },
+          {
+            "label": "Buy-and-build investments",
+            "value": 31.6,
+            "display": "31.6%"
+          },
+          {
+            "label": "Standalone investments",
+            "value": 23.1,
+            "display": "23.1%",
+            "tone": "muted"
+          }
+        ],
+        "source": "Source: Brigl et al., Boston Consulting Group, 2016. Historical sample; not a guarantee of future returns."
+      }
+    },
+    {
+      "p": "One of the most attractive financial benefits of consolidation is EBITDA multiple expansion. Smaller companies often sell at lower valuation multiples than larger, more established businesses. Consider two companies that each generate $1 million in EBITDA and are individually valued at 4× EBITDA, representing a combined enterprise value of $8 million. If consolidation creates a larger business generating $2 million in EBITDA that attracts a 6× multiple, its enterprise value increases to $12 million—a $4 million valuation increase before transaction costs, financing effects, or operating improvements. While illustrative and not guaranteed, this concept is supported by Hammer et al., who identify multiple expansion as an important driver of buy-and-build returns. More recent research by Heisig et al. similarly highlights the value created when smaller acquisitions purchased at lower multiples become part of a larger platform."
+    },
+    {
+      "p": "Smaller businesses are particularly attractive consolidation targets because many operate in highly fragmented industries. Private equity firms recognize the opportunity to combine independent operators into organizations with broader geographic coverage, stronger management, and more diversified revenue streams. In BCG's sample, buy-and-build deals in highly fragmented industries averaged an IRR of 42.2%, compared with 25.3% in highly concentrated industries. The same research found that smaller platform companies experienced particularly strong returns from buy-and-build strategies, suggesting that consolidation opportunities are not limited to already-large businesses <cite>(Brigl et al.)</cite>."
+    },
+    {
+      "p": "For independent business owners, consolidation offers an alternative to growing exclusively through internal operations. Acquiring a complementary competitor, merging with another established operator, or becoming part of a larger platform can unlock opportunities that may be difficult to achieve independently. However, successful consolidation requires disciplined acquisition pricing, effective integration, and strong management. Lertora and Gervasoni identify organizational and cultural integration as a major challenge."
+    },
+    {
+      "exhibit_html": {
+        "title": "A combined company can sell at a higher multiple",
+        "html": "<div class=\"exc\"><div class=\"col\"><div class=\"bx\"><div class=\"k\">COMPANY A</div><div>$1M EBITDA × 4</div><div class=\"v\">$4M</div></div><div class=\"bx\"><div class=\"k\">COMPANY B</div><div>$1M EBITDA × 4</div><div class=\"v\">$4M</div></div><div class=\"note\">Combined enterprise value <b style=\"color:#1b2430\">$8M</b></div></div><div class=\"arr\">→</div><div class=\"col\"><div class=\"bx big\"><div class=\"k\">CONSOLIDATED BUSINESS</div><div>$2M EBITDA × 6</div><div class=\"v\">$12M</div><div class=\"up\">+$4M</div><div class=\"note\">valuation increase before transaction costs, financing effects, or operating improvements</div></div></div></div>",
+        "source": "Illustrative example from the article; not guaranteed."
+      }
+    },
+    {
+      "p": "Private equity firms pursue roll-ups because combining businesses can create value through accelerated growth, operational efficiencies, and potentially higher EBITDA valuation multiples. For owners of smaller companies, understanding this strategy is important whether they are considering acquisitions, strategic partnerships, or an eventual sale."
+    },
+    {
+      "quote": "The value of a business is not determined solely by what it earns today, but also by the growth opportunities and scale it can offer a future buyer."
+    }
+  ],
+  "works_cited": [
+    "Brigl, Michael, et al. “How Private Equity Firms Fuel Next-Level Value Creation.” <i>Boston Consulting Group</i>, 19 Feb. 2016, <a href=\"https://www.bcg.com/publications/2016/private-equity-power-of-buy-build\">https://www.bcg.com/publications/2016/private-equity-power-of-buy-build</a>.",
+    "Hammer, Benjamin, et al. “Pricing and Value Creation in Private Equity-Backed Buy-and-Build Strategies.” <i>Journal of Corporate Finance</i>, vol. 77, 2022, article 102285, <a href=\"https://doi.org/10.1016/j.jcorpfin.2022.102285\">https://doi.org/10.1016/j.jcorpfin.2022.102285</a>.",
+    "Heisig, Philipp, et al. “Multiple Arbitrage and Buyout Performance: Evidence from Buy-and-Build Deal-Level Data.” <i>SSRN</i>, 20 Jan. 2026, <a href=\"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6100327\">https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6100327</a>. Working paper.",
+    "Lertora, Michele, and Anna Gervasoni. “Buy-and-Build Strategy: Evidence from a Survey of Private Equity General Partners.” <i>Sinergie Italian Journal of Management</i>, vol. 42, no. 2, 2024, pp. 233–251, <a href=\"https://doi.org/10.7433/s124.2024.11\">https://doi.org/10.7433/s124.2024.11</a>.",
+    "PitchBook. “2025 Annual US PE Breakdown.” <i>PitchBook Data</i>, Jan. 2026, <a href=\"https://pitchbook.brightspotcdn.com/8c/8b/0621ec674566a564da64b1a53874/2025-annual-us-pe-breakdown.pdf\">https://pitchbook.brightspotcdn.com/8c/8b/0621ec674566a564da64b1a53874/2025-annual-us-pe-breakdown.pdf</a>."
+  ],
+  "disclaimer": "General information only, not legal, tax, or financial advice.",
+  "web_slug": "roll-up-strategies-for-small-business-owners",
+  "card_summary": "A roll-up strategy combines smaller companies in one industry into a larger platform. Why private equity uses it, and what it means for business owners.",
+  "takeaways": [
+    "Expect most private equity buyers to be building roll-ups: add-on deals made up 72.9% of US private equity buyouts in 2025.",
+    "In a 2016 Boston Consulting Group study, buy-and-build deals averaged a 31.6% annual return, compared with 23.1% for standalone investments.",
+    "Larger, combined companies often sell at higher multiples, so owners of smaller firms benefit from understanding how buyers value them."
+  ],
+  "keywords": "roll-up strategy, private equity roll-up, buy-and-build strategy, platform and add-on acquisitions, EBITDA multiple expansion",
+  "author_bio": "Spyro Velaoras is a partner at Hammer Group Associates, where he advises business owners on maximizing the value of their companies and navigating the sale process.",
+  "meta_description": "A roll-up strategy combines smaller companies in one industry into a larger platform. Learn why private equity uses it and what it means for business owners."
+}
