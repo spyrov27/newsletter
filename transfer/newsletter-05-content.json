@@ -1,0 +1,223 @@
+{
+  "issue": 5,
+  "slug": "newsletter-05",
+  "date_label": "December 2026",
+  "author": "Spyro Velaoras",
+  "author_web": "Spyro Velaoras",
+  "upload_date": "December 16, 2026",
+  "title_main": "Pest Control Valuation Multiples: What Buyers Pay",
+  "title_italic": "SDE, EBITDA, and What Moves the Number in 2026",
+  "subject": "Pest control valuation multiples: what buyers pay, SDE vs EBITDA, and what moves the number",
+  "preview_text": "Why the same pest control company can be priced at 2 times earnings or 8 times EBITDA, and what owners can do to move the multiple.",
+  "blocks": [
+    {
+      "p": "Ask three people what a pest control company is worth and you may hear three very different numbers. A small company sold through an online marketplace might go for about two times its earnings. An advisor’s report might talk about six to eight times. And Rollins, the publicly traded owner of Orkin, was valued at about 17 times EBITDA at the end of September 2026 <cite>(Lincoln International, “Q3 2026”)</cite>. All three numbers can be right at the same time. They measure different kinds of earnings, for companies of different sizes, bought by different buyers. Knowing why is the first step toward a realistic pest control business valuation."
+    },
+    {
+      "p": "Here is the short answer. Small, owner-run pest control companies usually sell for a multiple of seller’s discretionary earnings (SDE). Among pest control businesses sold through BizBuySell from 2021 to 2025, the median price was 2.04 times SDE, and half sold for between about 1.7 and 3 times <cite>(BizBuySell, “Pest Control”)</cite>. Larger companies are priced on EBITDA instead. First Page Sage’s early-2025 estimates of pest control EBITDA multiples for private companies run from about 5 times for companies earning $500,000 to $1 million, up to about 8 times for those earning $5 million to $10 million <cite>(Bailyn)</cite>. These figures are estimates drawn from past deals, not a price for any one company."
+    },
+    {
+      "p": "The two kinds of multiples can’t be compared directly, because they start from different earnings. SDE takes the company’s profit and adds back one owner’s salary and benefits, along with personal and one-time expenses. EBITDA (earnings before interest, taxes, depreciation, and amortization) treats the pay of whoever runs the business as a normal cost <cite>(Mesia)</cite>. That is why smaller, owner-run businesses are usually valued on SDE, and larger businesses with management teams on EBITDA <cite>(Mesia)</cite>. A buyer of a small company is often buying a job along with the business; a buyer of a larger one expects managers to stay in place."
+    },
+    {
+      "p": "A simple example shows why a multiple means little on its own. Picture a hypothetical company that earns $200,000 in profit after paying its owner a $100,000 salary. Its SDE is $300,000. If a buyer would need to hire a general manager for $90,000 to replace the owner, its EBITDA is $210,000. At 2.5 times SDE, the company is worth $750,000. At 3.5 times EBITDA, it is worth $735,000. The price is almost the same, even though one multiple looks much bigger. So whenever someone quotes a pest control valuation multiple, the first question is: a multiple of what?"
+    },
+    {
+      "p": "Once the earnings are clear, size is the biggest reason the multiple climbs. Exhibit 1 puts the published figures on one ladder, from the small owner-run company to the publicly traded giants."
+    },
+    {
+      "exhibit_table": {
+        "title": "The bigger the company, the higher the multiple buyers pay",
+        "columns": [
+          "Type of company",
+          "Priced on",
+          "Typical multiple"
+        ],
+        "rows": [
+          [
+            "Small owner-run company (median SDE about $124,000)",
+            "SDE",
+            "1.7x to 3.0x (median 2.04x)"
+          ],
+          [
+            "Private company with $500,000 to $1 million of EBITDA",
+            "EBITDA",
+            "4.8x to 5.7x"
+          ],
+          [
+            "Private company with $1 million to $5 million of EBITDA",
+            "EBITDA",
+            "6.3x to 6.9x"
+          ],
+          [
+            "Private company with $5 million to $10 million of EBITDA",
+            "EBITDA",
+            "7.6x to 8.3x"
+          ],
+          [
+            "Public companies (Rentokil Initial and Rollins)",
+            "EBITDA",
+            "10.9x to 17.4x"
+          ]
+        ],
+        "source": "Source: BizBuySell pest control benchmarks (businesses sold 2021 to 2025; middle half and median); First Page Sage, private pest control companies, Q1 2025 (range across residential, commercial, industrial, and agricultural); Lincoln International, Q3 2026 Facilities Services Market Update (enterprise value to trailing EBITDA, as of Sept. 30, 2026)."
+      }
+    },
+    {
+      "p": "Several things help explain why the multiple climbs with size. A bigger company has managers, so its value doesn’t walk out the door with the owner. It has more customers and more technicians, so losing one account or one employee matters less. It also draws more buyers. In pest control, most buyers are strategic rather than financial <cite>(Bailyn)</cite>, meaning companies already in the business rather than pure financial investors."
+    },
+    {
+      "p": "The top of the ladder is a reminder that multiples move. Rollins was valued at 34.7 times EBITDA at the end of 2025, 24.0 times at the end of June 2026, and 17.4 times at the end of September 2026 <cite>(Lincoln International, “Q4 2025”; “Q2 2026”; “Q3 2026”)</cite>. Over the summer its yearly revenue still edged up, but its share price fell from about $42 to about $30 <cite>(Lincoln International, “Q2 2026”; “Q3 2026”)</cite>. Private deal multiples tend to move more slowly than stock prices, but they move too, so any figure in an article like this one is a snapshot, not a promise."
+    },
+    {
+      "p": "Size is only half the story. Two pest control companies with the same earnings can still sell for very different multiples, and one of the biggest reasons, when owners ask what drives valuation multiples for pest control firms, is how much of the revenue repeats. Signed monthly and quarterly service routes set most of the value <cite>(Hern)</cite>, because that revenue is likely to still be there after the sale. Exhibit 2 shows how one pest control advisory firm groups companies by recurring revenue and by how many accounts they lose each month."
+    },
+    {
+      "exhibit_table": {
+        "title": "More recurring revenue and fewer lost accounts mean a higher multiple",
+        "columns": [
+          "Company profile",
+          "Recurring revenue",
+          "Accounts lost per month",
+          "Typical EBITDA multiple"
+        ],
+        "rows": [
+          [
+            "Mostly one-time jobs",
+            "Under 40%",
+            "Over 4%",
+            "3.3x to 4.0x"
+          ],
+          [
+            "Solid regional operator",
+            "40% to 65%",
+            "2% to 4%",
+            "4.5x to 5.5x"
+          ],
+          [
+            "Strong recurring base",
+            "65% to 80%",
+            "1.5% to 2%",
+            "5.5x to 6.5x"
+          ],
+          [
+            "Best in class",
+            "80% or more",
+            "Under 2%",
+            "6.0x to 8.0x or more"
+          ]
+        ],
+        "source": "Source: CT Acquisitions, Pest Control Business Valuation in 2026 (the firm’s own analysis of pest control deals; observations, not a formal valuation)."
+      }
+    },
+    {
+      "p": "Monthly figures look small, but they add up. A company that loses 2% of its accounts every month loses about a fifth of them over a year, and has to win that many back just to stand still. One valuation firm puts it plainly: “A firm that holds 90 percent of accounts looks far safer than one losing a quarter each year” <cite>(Hern)</cite>."
+    },
+    {
+      "p": "The kind of contract matters as well. Auto-renewing agreements that can be transferred let a buyer step into a set revenue base, while month-to-month or verbal accounts leave more room for customers to leave. Termite bonds count as a separate, high-value class of revenue because they renew for years, and commercial accounts often sign longer contracts and leave less often than homeowners <cite>(Hern)</cite>. Route density helps too: tight routes cut drive time and fuel, so each technician can make more stops per hour. On the other side of the ledger, buyers worry about a few large customers making up too much of the revenue, frequent technician turnover, weak licensing compliance, and heavy reliance on one-time jobs <cite>(Hern)</cite>."
+    },
+    {
+      "p": "Two more factors sit with the owner. The first is dependence: a company that stalls when the founder steps away is harder to sell <cite>(Hern)</cite>, and buyers price that risk into the multiple. The second is the books. A buyer can only apply a multiple to earnings it can verify, so cash jobs that never reach the books, or personal expenses mixed into the business, can drop out of the valuation or turn into arguments during the buyer’s review. For some companies, cleaning this up takes years, which is why it pays to start long before a sale."
+    },
+    {
+      "p": "The same ladder explains why consolidators can pay well for a good company. When a larger operator buys a smaller one, the smaller company’s earnings start to be valued at the larger company’s multiple. For example, a buyer that pays 5 times EBITDA for a company and folds it into a business valued at 8 times has created value before it improves anything. That gap is one of the engines behind private equity roll-ups, which our article on roll-up strategies explains in more detail. It is also why recurring contracts and clean books matter so much to these buyers: they make a company easy to fold in."
+    },
+    {
+      "p": "How does pest control compare with other trades? Among small businesses sold through BizBuySell over the past five years, pest control companies stood out on one measure: buyers paid an average of about $1.01 for every dollar of revenue, more than for HVAC, plumbing, landscaping, cleaning, electrical, or auto repair businesses <cite>(BizBuySell, “Business Valuation Multiples”)</cite>."
+    },
+    {
+      "p": "On earnings, though, pest control sits in the middle of the pack, at an average of 2.46 times SDE, compared with 2.83 for HVAC and 2.25 for cleaning businesses <cite>(BizBuySell, “Business Valuation Multiples”)</cite>. The difference comes from margins. Small pest control companies keep a large share of revenue as owner earnings, a median of about 47% in BizBuySell’s pest control data <cite>(BizBuySell, “Pest Control”)</cite>, so each dollar of revenue carries more profit. That is also why revenue rules of thumb are risky. BizBuySell itself says cash flow to the owner is a more reliable indicator than revenue <cite>(BizBuySell, “Business Valuation Multiples”)</cite>. Exhibit 3 shows how far pest control stands apart on the revenue measure."
+    },
+    {
+      "exhibit_bars": {
+        "title": "Small pest control companies sell for more per dollar of revenue than other trades",
+        "unit": "",
+        "max": 1.2,
+        "ticks": [
+          0,
+          0.3,
+          0.6,
+          0.9,
+          1.2
+        ],
+        "bars": [
+          {
+            "label": "Pest control",
+            "value": 1.01,
+            "display": "1.01x",
+            "tone": "primary"
+          },
+          {
+            "label": "Landscaping and yard service",
+            "value": 0.72,
+            "display": "0.72x",
+            "tone": "muted"
+          },
+          {
+            "label": "Cleaning",
+            "value": 0.72,
+            "display": "0.72x",
+            "tone": "muted"
+          },
+          {
+            "label": "Plumbing",
+            "value": 0.69,
+            "display": "0.69x",
+            "tone": "muted"
+          },
+          {
+            "label": "Auto repair and service",
+            "value": 0.65,
+            "display": "0.65x",
+            "tone": "muted"
+          },
+          {
+            "label": "Electrical and mechanical contracting",
+            "value": 0.63,
+            "display": "0.63x",
+            "tone": "muted"
+          },
+          {
+            "label": "HVAC",
+            "value": 0.6,
+            "display": "0.60x",
+            "tone": "muted"
+          }
+        ],
+        "source": "Source: BizBuySell, Business Valuation Multiples by Industry. Average sale price divided by revenue for small businesses sold from Q3 2021 through Q2 2026."
+      }
+    },
+    {
+      "p": "So, how much is my pest control company worth? The honest answer starts with the company’s own numbers, not an industry average. The first step is to recast the earnings as SDE or EBITDA, with every add-back documented. Next comes measuring what buyers will measure: the share of revenue under recurring contracts, the number of accounts lost each month, and how dense the routes are. With those in hand, the company can be compared with recent sales of similar size and mix. Even then, published ranges are only a guide. The real test of any valuation of a pest control business is what several qualified buyers will offer, and on what terms, since the headline price and the cash at closing are rarely the same."
+    },
+    {
+      "p": "Hammer Group Associates is an M&amp;A advisory firm for business owners. We help owners understand what their companies are worth, increase their value before a sale, find qualified buyers, and negotiate the terms through closing. Getting started is simple: book a no-obligation consultation."
+    },
+    {
+      "quote": "A multiple is the buyer’s verdict on how safe and lasting a company’s earnings are, and owners can move it long before they sell."
+    }
+  ],
+  "works_cited": [
+    "Bailyn, Evan. “EBITDA Multiples for Pest Control Companies.” <em>First Page Sage</em>, 6 Feb. 2025, <a href=\"https://firstpagesage.com/business/ebitda-multiples-for-pest-control-companies/\">https://firstpagesage.com/business/ebitda-multiples-for-pest-control-companies/</a>.",
+    "BizBuySell. “Business Valuation Multiples by Industry.” <em>BizBuySell Learning Center</em>, 2026, <a href=\"https://www.bizbuysell.com/learning-center/industry-valuation-multiples/\">https://www.bizbuysell.com/learning-center/industry-valuation-multiples/</a>.",
+    "BizBuySell. “Pest Control Business Valuation Benchmarks.” <em>BizBuySell Learning Center</em>, 2026, <a href=\"https://www.bizbuysell.com/learning-center/valuation-benchmarks/pest-control/\">https://www.bizbuysell.com/learning-center/valuation-benchmarks/pest-control/</a>.",
+    "Hern, David. “How to Value a Pest Control Company: Recurring Routes Matter.” <em>Sofer Advisors</em>, Aug. 2026, <a href=\"https://soferadvisors.com/insights/blog/how-to-value-a-pest-control-company-recurring-routes-matter/\">https://soferadvisors.com/insights/blog/how-to-value-a-pest-control-company-recurring-routes-matter/</a>.",
+    "Lincoln International. <em>Facilities Services Market Update: Q2 2026</em>. 2026, <a href=\"https://www.lincolninternational.com/wp-content/uploads/Q2_2026-Facilities-Services-Market-Update.pdf\">https://www.lincolninternational.com/wp-content/uploads/Q2_2026-Facilities-Services-Market-Update.pdf</a>.",
+    "Lincoln International. <em>Facilities Services Market Update: Q3 2026</em>. 2026, <a href=\"https://www.lincolninternational.com/wp-content/uploads/Q3_2026-Facilities-Services-Market-Update.pdf\">https://www.lincolninternational.com/wp-content/uploads/Q3_2026-Facilities-Services-Market-Update.pdf</a>.",
+    "Lincoln International. <em>Facilities Services Market Update: Q4 2025</em>. 2026, <a href=\"https://www.lincolninternational.com/wp-content/uploads/Q4_2025-Facilities-Services-Market-Update.pdf\">https://www.lincolninternational.com/wp-content/uploads/Q4_2025-Facilities-Services-Market-Update.pdf</a>.",
+    "Mesia, Harris. “EBITDA and SDE: The Earnings Metrics That Drive Small Business Valuations.” <em>SCORE</em>, 28 Oct. 2026, <a href=\"https://www.score.org/articles/ebitda-vs-sde/\">https://www.score.org/articles/ebitda-vs-sde/</a>.",
+    "Totter, Christoph. “Pest Control Business Valuation in 2026: EBITDA Multiples &amp; Recurring Premium.” <em>CT Acquisitions</em>, 2026, <a href=\"https://www.ctacquisitions.com/pest-control-business-valuation-guide/\">https://www.ctacquisitions.com/pest-control-business-valuation-guide/</a>."
+  ],
+  "disclaimer": "General information only, not legal, tax, or financial advice. Multiples are published market estimates, not a valuation of any specific company.",
+  "thumbnail": "newsletter-05-thumbnail.jpg",
+  "thumbnail_alt": "A sunny office desk with financial reports showing bar charts, a calculator, reading glasses, and a model white service van",
+  "web_slug": "pest-control-valuation-multiples",
+  "card_summary": "Pest control valuation multiples explained: SDE vs EBITDA, what buyers pay by company size, and how recurring revenue and retention move the number.",
+  "takeaways": [
+    "Ask “a multiple of what?” before comparing numbers: small pest control companies sell for about 2 times SDE, while larger ones are priced at roughly 5 to 8 times EBITDA.",
+    "Get more customers on service plans and keep the ones you have: in one advisory firm’s data, companies with mostly repeat customers sell for about twice the multiple of those that rely on one-time jobs.",
+    "Get every dollar of earnings on the books well before a sale, since buyers apply the multiple only to profit they can verify."
+  ],
+  "keywords": "pest control business valuation, valuation of pest control business, how much is my pest control company worth, pest control valuation multiple, pest control ebitda multiples, pest control sde multiple, what drives valuation multiples for pest control firms, ebitda multiples by industry",
+  "author_bio": "Spyro Velaoras is a partner at Hammer Group Associates, where he advises business owners on maximizing the value of their companies and navigating the sale process."
+}
