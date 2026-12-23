@@ -1,0 +1,150 @@
+{
+ "issue": 6,
+ "slug": "newsletter-06",
+ "date_label": "December 2026",
+ "author": "Spyro Velaoras",
+ "author_web": "Spyro Velaoras",
+ "upload_date": "December 23, 2026",
+ "title_main": "Business Broker vs M&A Advisor: How to Choose",
+ "title_italic": "What Each Does, How Each Finds Buyers, and When to Sell Without One",
+ "subject": "Business broker vs M&A advisor: what each does, how each finds buyers, and selling without one",
+ "preview_text": "Brokers and M&A advisors both help owners sell, but they find buyers in very different ways. Here is how owners can tell which one fits.",
+ "blocks": [
+  {
+   "p": "For an owner getting ready to sell, the first big decision often comes before any buyer shows up: who should help with the sale? The business broker vs M&amp;A advisor question confuses many owners, because the titles sound alike and both help owners sell. In practice they tend to serve companies of different sizes, reach buyers in different ways, and run very different processes. The right choice depends less on the label than on who is most likely to buy the company."
+  },
+  {
+   "p": "Here is the short version. Business brokers generally work with companies that earn about $250,000 to $2 million of EBITDA a year, while M&amp;A advisors generally work with companies earning $1 million or more <cite>(Kapoor)</cite>. EBITDA stands for earnings before interest, taxes, depreciation, and amortization, and it is a common measure of a company’s operating profit. The two ranges overlap in the middle, which is why size alone rarely settles the question. A better test is how each one finds buyers."
+  },
+  {
+   "p": "A business broker usually works much like a real estate agent <cite>(Sanchez)</cite>. The broker prepares an anonymous profile of the company and shares it widely, through public listing sites and mass email marketing <cite>(Kapoor)</cite>. Brokers market businesses on online platforms such as BizBuySell, through their own customer databases, and by co-brokering with other brokers through a shared listing service <cite>(Sanchez)</cite>. That wide net suits smaller companies, which often draw local buyers who want to buy a business and run it themselves <cite>(Kapoor)</cite>. Brokers tend to offer basic valuations, handle the sale in a more transactional way, and are generally paid only a success fee, or commission, when the deal closes <cite>(Kapoor)</cite>. The typical commission is 10% to 15% of the sale price for businesses up to about $1 million, with a reduced percentage above that <cite>(Sanchez)</cite>."
+  },
+  {
+   "p": "An M&amp;A advisor (M&amp;A stands for mergers and acquisitions) takes a targeted approach. Instead of listing the company, the advisor reaches out to a curated list of likely buyers <cite>(Kapoor)</cite>. For a larger company, those buyers often include strategic buyers, meaning companies in the same or a related industry, and private equity firms, which use pooled investor money to buy and grow companies. Advisors also tend to prepare more detailed valuations and help structure terms such as earn-outs, where part of the price depends on how the business performs after the sale <cite>(Kapoor)</cite>. Fees differ as well. Axial’s data shows that just over 70% of M&amp;A advisors charged some type of engagement fee in 2023, such as a fixed or monthly fee, on top of a success fee <cite>(Kapoor)</cite>."
+  },
+  {
+   "p": "Investment banks sit above both. They mostly take on larger companies, so for an owner-run business the investment banker vs M&amp;A advisor vs business broker question usually comes down to the first two. Exhibit 1 sums up the main M&amp;A advisor vs business broker differences."
+  },
+  {
+   "exhibit_table": {
+    "title": "Brokers cast a wide net, while M&amp;A advisors go after likely buyers",
+    "columns": [
+     "What to compare",
+     "Business broker",
+     "M&A advisor"
+    ],
+    "rows": [
+     [
+      "Typical company size",
+      "About $250,000 to $2 million of EBITDA",
+      "About $1 million of EBITDA and up"
+     ],
+     [
+      "How buyers are found",
+      "Anonymous profile on listing sites and email marketing",
+      "Direct outreach to a curated list of likely buyers"
+     ],
+     [
+      "Valuation",
+      "Basic valuation",
+      "Detailed valuation"
+     ],
+     [
+      "Deal terms",
+      "More transactional",
+      "Helps structure terms such as earn-outs"
+     ],
+     [
+      "How they are paid",
+      "Usually a success fee only, often 10% to 15% on sales up to about $1 million",
+      "Often an engagement fee plus a success fee"
+     ]
+    ],
+    "source": "Source: Kapoor, Axial (updated June 2025); Sanchez, BizBuySell Learning Center. General patterns only; individual firms vary."
+   }
+  },
+  {
+   "p": "The most useful way to choose, then, is to start with the likely buyer. Every quarter, the International Business Brokers Association (IBBA) and the M&amp;A Source survey business brokers and M&amp;A advisors about the deals they closed. In the second quarter of 2026, 255 of them reported on 181 completed transactions <cite>(IBBA and M&amp;A Source)</cite>. The results show how sharply the buyer changes with the size of the deal."
+  },
+  {
+   "p": "In deals valued under $500,000, first-time buyers made up 49% of buyers, and 66% of buyers were located within 20 miles of the seller. In deals of $5 million to $50 million, private equity firms made up 47% of buyers and strategic buyers 35%, and 71% of buyers came from more than 100 miles away <cite>(IBBA and M&amp;A Source)</cite>. One contributor to the report put it simply: below $5 million in revenue, “buyers are often local,” so a broker with a strong local network can make a real difference, while larger companies need an advisor who can run a broad, disciplined process <cite>(IBBA and M&amp;A Source)</cite>."
+  },
+  {
+   "exhibit_table": {
+    "title": "The bigger the deal, the farther away the buyer",
+    "columns": [
+     "Deal value",
+     "Most common buyers",
+     "Where buyers came from"
+    ],
+    "rows": [
+     [
+      "Under $500,000",
+      "First-time buyers (49%), serial entrepreneurs (31%)",
+      "66% within 20 miles of the seller"
+     ],
+     [
+      "$500,000 to $1 million",
+      "First-time buyers and serial entrepreneurs (38% each), strategic companies (24%)",
+      "57% within 20 miles; 30% more than 100 miles away"
+     ],
+     [
+      "$1 million to $2 million",
+      "Serial entrepreneurs (44%), first-time buyers (38%), strategic companies (19%)",
+      "50% within 20 miles; 28% more than 100 miles away"
+     ],
+     [
+      "$2 million to $5 million",
+      "First-time buyers (47%), serial entrepreneurs (27%), strategic companies (17%)",
+      "53% within 20 miles; 20% more than 100 miles away"
+     ],
+     [
+      "$5 million to $50 million",
+      "Private equity (47%), strategic buyers (35%)",
+      "71% more than 100 miles away"
+     ]
+    ],
+    "source": "Source: IBBA and M&amp;A Source, Market Pulse Executive Summary, Q2 2026 (survey of 255 business brokers and M&amp;A advisors, completed July 1 to 15, 2026)."
+   }
+  },
+  {
+   "p": "Size also changes how much competition a seller gets. In the same survey, deals valued over $2 million drew about five offers each on average, while deals under $500,000 averaged just 1.7 <cite>(IBBA and M&amp;A Source)</cite>. More serious offers give a seller more leverage on price and terms, which is why reaching the right buyers matters more than reaching the most people. Terms deserve as much attention as the headline price. Sellers received 83% to 92% of the deal value in cash at closing on average, counting the buyer’s own money and bank loans, and seller financing made up less than 10% of most deals <cite>(IBBA and M&amp;A Source)</cite>. The rest of the price, and how and when it gets paid, is often where an experienced negotiator earns their keep."
+  },
+  {
+   "p": "Pest control shows why the buyer question comes first. A small, owner-run pest control company may be a good fit for a local broker, because its most likely buyer could be a technician, a competitor across town, or someone who wants to own a business. A larger company with recurring service contracts across a region is a different case. Its likely buyers include consolidators and private equity-backed platforms looking to add routes and customers. Across all industries, 53% of buyers in $5 million to $50 million deals were buying a horizontal add-on, a company in the same line of business to combine with one they already own <cite>(IBBA and M&amp;A Source)</cite>. Owners searching for a pest control business broker should ask early how the firm plans to reach buyers outside the local area."
+  },
+  {
+   "p": "Whichever route an owner picks, the practical question is the one owners type into search bars every day: “how to find a buyer for my business,” or “how to find a buyer for my small business.” The work happens in a set order. First, set a value before marketing the company to anyone, as the U.S. Small Business Administration recommends <cite>(U.S. Small Business Administration)</cite>. Next, list who could realistically buy: key employees, competitors, suppliers or customers, local entrepreneurs, larger companies in the industry, and private equity firms. Then prepare a short anonymous summary of the company, often called a teaser, and share details only after a buyer signs a nondisclosure agreement (NDA), a contract that keeps the information confidential. Finally, ask serious buyers to show they can pay, through proof of funds or a financing letter, before opening the books in full."
+  },
+  {
+   "p": "Some owners decide to sell without a broker or advisor at all. That can work, especially when the buyer is already known, such as a longtime manager or a friendly competitor. Owners weighing how to sell a small business without a broker should be clear about what they will be doing themselves: the valuation, the marketing, screening buyers, keeping the sale confidential, and negotiating the price and terms, all while running the business. The paperwork matters too. The SBA notes that every sale needs a sales agreement covering the assets, liabilities, adjustments, and any broker fees, and that an attorney should review it <cite>(U.S. Small Business Administration)</cite>. Selling alone also means taking whatever competition the owner can find on their own, and in the IBBA survey, deals under $500,000 drew just 1.7 offers on average."
+  },
+  {
+   "p": "Before hiring anyone, a few questions cut through the titles. Who are the most likely buyers for this company, and how will they be reached? How many similar companies has the team worked on? How is the fee structured, and is any of it due before a sale? Who will run the process day to day? And how will the sale stay confidential from employees, customers, and competitors? The answer to the first question is the most telling, because it shows whether the firm plans to wait for buyers to find the company or go out and find them."
+  },
+  {
+   "p": "Hammer Group Associates is an M&amp;A advisory firm for business owners. We help owners understand what their companies are worth, increase their value before a sale, find qualified buyers, and negotiate the terms through closing. Getting started is simple: book a no-obligation consultation."
+  },
+  {
+   "quote": "Start with the buyer most likely to pay for the company, then choose the help that can reach them."
+  }
+ ],
+ "works_cited": [
+  "IBBA and M&amp;A Source. <em>Market Pulse Executive Summary: Q2 2026</em>. International Business Brokers Association, Aug. 2026, <a href=\"https://www.ibba.org/wp-content/uploads/2026/08/mp-executive-courtesy-q2-2026.pdf\">https://www.ibba.org/wp-content/uploads/2026/08/mp-executive-courtesy-q2-2026.pdf</a>.",
+  "Kapoor, Tejan. “Business Broker vs M&amp;A Advisor: Finding a Partner to Help You Sell Your Business.” <em>Axial</em>, updated 20 June 2025, <a href=\"https://www.axial.net/forum/business-broker-vs-ma-advisor/\">https://www.axial.net/forum/business-broker-vs-ma-advisor/</a>.",
+  "Sanchez, Gil. “To Pay or Not to Pay — Business Broker Fees.” <em>BizBuySell Learning Center</em>, accessed 21 Dec. 2026, <a href=\"https://www.bizbuysell.com/learning-center/article/business-broker-fees/\">https://www.bizbuysell.com/learning-center/article/business-broker-fees/</a>.",
+  "U.S. Small Business Administration. “Close or Sell Your Business.” <em>Manage Your Business</em>, accessed 21 Dec. 2026, <a href=\"https://www.sba.gov/counseling/manage-your-business/#close-or-sell-your-business\">https://www.sba.gov/counseling/manage-your-business/#close-or-sell-your-business</a>."
+ ],
+ "disclaimer": "General information only, not legal, tax, or financial advice. Survey figures describe deals reported in the IBBA and M&amp;A Source Market Pulse survey and are not a prediction for any specific company.",
+ "thumbnail": "newsletter-06-thumbnail.jpg",
+ "thumbnail_alt": "A sunlit conference table with navy and light blue folders, a pen, a coffee cup, a plant, and a laptop by a window",
+ "web_slug": "business-broker-vs-ma-advisor",
+ "card_summary": "Business broker vs M&A advisor: how each finds buyers, what they charge, who buys at each deal size, and what selling without a broker takes.",
+ "takeaways": [
+  "Brokers usually fit smaller companies. M&amp;A advisors usually fit companies with $1 million or more in yearly profit.",
+  "Ask how they’ll find buyers. In $5 million to $50 million deals, 71% of buyers were over 100 miles away.",
+  "Judge offers by the cash paid at closing, not just the price. On average, sellers got 83% to 92% upfront."
+ ],
+ "keywords": "business broker vs m&a advisor, m&a advisor vs business broker, m&a advisor vs business broker differences, investment banker vs m&a advisor vs business broker, how to find a buyer for my business, how to find a buyer for my small business, how to sell a small business without a broker, pest control business broker",
+ "author_bio": "Spyro Velaoras is a partner at Hammer Group Associates, where he advises business owners on maximizing the value of their companies and navigating the sale process."
+}
