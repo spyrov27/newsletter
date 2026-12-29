@@ -1,0 +1,65 @@
+{
+ "web_slug": "monthly-deal-report-december-2026",
+ "title": "Who Bought What in December 2026: Monthly Deal Report",
+ "dek": "Pest Control, Auto Repair, and Tire Shop Sales",
+ "upload_date": "January 1, 2027",
+ "author": "Spyro Velaoras",
+ "card_summary": "Pick your industry to see who sold and who bought in December 2026: pest control, or auto repair and tire shops.",
+ "meta_description": "Pick your industry to see which businesses were reported sold in December 2026, who bought them, and what it means for owners who may sell one day.",
+ "cover": "monthly-deal-report-december-2026.jpg",
+ "cover_alt": "One hand passing a ring of keys to another over a signed contract, with snowy evergreens outside a sunny window",
+ "heading": "Pick your industry",
+ "intro": "Each report shows who sold, who bought, and what it means if you own a similar business.",
+ "industries": [
+  {
+   "name": "Pest control",
+   "sales": 5,
+   "line": "Four buyers, and two of them are family-owned companies.",
+   "report": "pest-control-deals-december-2026",
+   "image": "pest-control-deals-december-2026.jpg"
+  },
+  {
+   "name": "Auto repair and tire shops",
+   "sales": 10,
+   "line": "Four buyers, and eight of the ten sales were single shops.",
+   "report": "auto-repair-deals-december-2026",
+   "image": "auto-repair-deals-december-2026.jpg"
+  }
+ ],
+ "summary_heading": "December across both industries",
+ "summary": "Fifteen businesses in these two industries were reported sold in December 2026. Groups backed by private equity made 11 of the purchases. The other four went to two family-owned pest control companies and one tire chain. None of the reports gave a price.",
+ "exhibit_bars": {
+  "title": "Groups backed by private equity made 11 of December’s 15 purchases",
+  "unit": "",
+  "max": 12,
+  "ticks": [
+   0,
+   3,
+   6,
+   9,
+   12
+  ],
+  "bars": [
+   {
+    "label": "Private equity-backed groups",
+    "value": 11,
+    "display": "11 sales",
+    "tone": "primary"
+   },
+   {
+    "label": "Family-owned companies",
+    "value": 2,
+    "display": "2",
+    "tone": "primary"
+   },
+   {
+    "label": "Tire chain (Les Schwab)",
+    "value": 2,
+    "display": "2",
+    "tone": "muted"
+   }
+  ],
+  "source": "Source: the two reports above. Counts publicly reported sales only."
+ },
+ "fine_print": "Sale details come from public reports and have not been independently verified by Hammer Group Associates, which was not involved in these sales."
+}
