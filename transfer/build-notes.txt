@@ -1,0 +1,26 @@
+Build a monthly deal report made of separate pages: one page to pick an industry, and one report page for each industry. Run the full tests and the production build, then commit. Do not publish. Do not change any other page, article, text, or style.
+
+Files are public in this folder (curl them): https://raw.githubusercontent.com/spyrov27/newsletter/319406217c65219b689d9d59dcd3aea35b04fb23/transfer/
+
+1) TWO REPORT ARTICLES in src/lib/newsletters.ts, built like every other article, word for word from the files:
+- /news/pest-control-deals-december-2026 from pest-control-deals-december-2026.json, cover pest-control-deals-december-2026.jpg, PDF Who-Bought-Pest-Control-Companies-in-December-2026.pdf (780,552 bytes). Topics: acquisitions, buyers, pest-control. Service page: the pest control page. signupIndustry: pest.
+- /news/auto-repair-deals-december-2026 from auto-repair-deals-december-2026.json, cover auto-repair-deals-december-2026.jpg, PDF Who-Bought-Auto-Repair-and-Tire-Shops-in-December-2026.pdf (737,494 bytes). Topics: acquisitions, buyers, auto-repair. Service page: /who-is-buying-auto-repair-shops. signupIndustry: auto.
+- "title_main" is the title and "title_italic" is the dek. "headings" lists section headings and the start of the paragraph each one goes before. Turn the links inside paragraphs into normal in-text links. PDFs go in public/newsletters/ with the same names.
+
+2) THE PAGE TO PICK AN INDUSTRY: /news/monthly-deal-report-december-2026, from pick-your-industry-page.json. It uses the site's normal article header (breadcrumb Home / News, logo row, title, dek, byline with the date), but no PDF button, no read time, and no large cover image. Right under the header, visible without scrolling far:
+- H2 from "heading", then the "intro" line.
+- One large card per industry, in the order given. The whole card is one link to that industry's report: its picture (16:9, not cropped), the industry name in bold, "5 sales reported" (from "sales"), the "line", and "Read the report" with an arrow. Two cards side by side on desktop, stacked on phones. Three per row on desktop once there are three or more, so new industries just add a card. Same card style, hover, and keyboard focus as the cards on /news.
+- Under the cards, one small line: "Don't see your industry? Talk with us", linking to the same place as that line in the Industries menu.
+- Then H2 from "summary_heading", the "summary" paragraph, and the bar exhibit from "exhibit_bars" in the usual exhibit style, without an exhibit number. Then "fine_print" in the usual small gray text, and the usual closing sections of an article page.
+
+3) MOVING BETWEEN REPORTS: on each industry report, directly under the header and above the cover, add a slim row: "December 2026 report:" followed by one small pill per industry. The current one is highlighted and marked aria-current="page"; the others are links. At the end of the row, a text link "All industries" goes to the page to pick an industry. It wraps cleanly on phones.
+
+4) ONE CARD ON /news: the report shows as ONE card, for the page to pick an industry, with cover monthly-deal-report-december-2026.jpg and its "card_summary". The two industry reports never get their own cards on /news, on the home page, or anywhere that lists the newest articles. They can still appear in "Keep reading". Add a small data structure for this (a report lists its industries and their article slugs), so next month is one new report entry plus one article per industry, with no new component or page file.
+
+5) SEO: all three pages get their own title, description, canonical, social image, and structured data like other articles (CollectionPage for the page to pick an industry). All three go in the sitemap and llms.txt. In RSS, only the page to pick an industry.
+
+6) HIDE SWITCH: one flag per report, "live", set to false now. While it is false, the published site must not show any of the three pages or link to them: no cards, no "Keep reading", no sitemap, llms.txt, or RSS entry, no IndexNow ping, noindex, and the three addresses forward to /news. In the Lovable preview the three pages and the /news card must be visible, so we can check them. Setting it to true must be the only edit needed to put everything live.
+
+7) Document this in NEWSLETTERS.md: how to add next month's report, how to add an industry, and the live switch. Add tests: every industry in a report points to an existing article, the industry articles don't appear as /news cards, and nothing from a report with live false appears in the sitemap, RSS, or llms.txt.
+
+When done, tell me which file holds the live switch and what read time each report shows.
